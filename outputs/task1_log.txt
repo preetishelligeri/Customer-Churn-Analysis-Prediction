@@ -1,0 +1,9 @@
+Raw shape: (7043, 21)
+Duplicate customerIDs: 0
+Explicit NaN cells: 0
+Hidden missing TotalCharges after conversion: 11 rows (all have tenure = [np.int64(0)])
+Imputed TotalCharges = 0 for tenure-0 customers (not yet billed).
+Collapsed 'No phone service' / 'No internet service' into 'No' for add-on columns (information is already carried by PhoneService / InternetService).
+Remaining missing values: 0
+One-hot encoded 16 categorical columns: ['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod']
+Encoded shape: (7043, 24)

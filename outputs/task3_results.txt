@@ -1,0 +1,38 @@
+
+TenureSegment
+                 Customers  ChurnRate
+TenureSegment                        
+0-12 m (New)          2186       47.4
+13-24 m               1024       28.7
+25-48 m               1594       20.4
+49-72 m (Loyal)       2239        9.5
+
+ChargeSegment
+                Customers  ChurnRate
+ChargeSegment                       
+Low (<=35)           1735       10.9
+Medium (35-70)       1725       23.9
+High (>70)           3583       35.4
+
+Contract
+                Customers  ChurnRate
+Contract                            
+Month-to-month       3875       42.7
+One year             1473       11.3
+Two year             1695        2.8
+
+Churn % Tenure x Contract
+Contract         Month-to-month  One year  Two year
+TenureSegment                                      
+0-12 m (New)               51.4      10.5       0.0
+13-24 m                    37.7       8.1       0.0
+25-48 m                    32.9      10.6       2.2
+49-72 m (Loyal)            26.0      12.9       3.3
+
+Combined business segments
+                                           Customers  ChurnRate  AvgMonthly
+Segment                                                                    
+High-risk: new, month-to-month, high bill        856       69.0        83.1
+At-risk: new, month-to-month                    1138       38.0        39.5
+Core / Other                                    2360       28.0        67.6
+Loyal: long tenure, contracted                  2689        6.9        67.1

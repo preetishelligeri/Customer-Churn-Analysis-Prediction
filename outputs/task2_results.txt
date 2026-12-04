@@ -1,0 +1,11 @@
+Overall churn rate: 26.54% (1869 of 7043 customers)
+Churn % by gender: Female=26.9%, Male=26.2%
+Churn % by SeniorCitizen: No=23.6%, Yes=41.7%
+Churn % by Partner: No=33.0%, Yes=19.7%
+Churn % by Dependents: No=31.3%, Yes=15.5%
+Tenure: mean=32.4, median=29; churned mean=18.0 vs retained mean=37.6
+Churn % by Contract: Two year=2.8%, One year=11.3%, Month-to-month=42.7%
+  Chi-square test Contract vs Churn: chi2=1184.6, p=5.86e-258
+Churn % by PaymentMethod: Credit card (automatic)=15.2%, Bank transfer (automatic)=16.7%, Mailed check=19.1%, Electronic check=45.3%
+  Chi-square test PaymentMethod vs Churn: chi2=648.1, p=3.68e-140
+Churn % by InternetService: DSL=19.0%, Fiber optic=41.9%, No=7.4%

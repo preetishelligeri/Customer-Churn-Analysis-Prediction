@@ -1,0 +1,31 @@
+                         Model  Accuracy  Precision  Recall    F1  ROC_AUC  CV_AUC
+           Logistic Regression     0.807      0.659   0.564 0.608    0.842   0.845
+Logistic Regression (balanced)     0.739      0.505   0.781 0.613    0.841   0.845
+                 Random Forest     0.757      0.530   0.735 0.616    0.842   0.842
+
+Classification report (Logistic Regression, balanced):
+              precision    recall  f1-score   support
+
+        Stay       0.90      0.72      0.80      1035
+       Churn       0.51      0.78      0.61       374
+
+    accuracy                           0.74      1409
+   macro avg       0.70      0.75      0.71      1409
+weighted avg       0.80      0.74      0.75      1409
+
+
+Top churn-increasing drivers:
+InternetService_Fiber optic       0.777
+TotalCharges                      0.488
+StreamingMovies_Yes               0.273
+StreamingTV_Yes                   0.260
+MultipleLines_Yes                 0.195
+PaymentMethod_Electronic check    0.188
+
+Top churn-reducing drivers:
+tenure               -1.156
+MonthlyCharges       -0.955
+InternetService_No   -0.661
+Contract_Two year    -0.616
+Contract_One year    -0.296
+OnlineSecurity_Yes   -0.120
